@@ -1,6 +1,6 @@
 ---
 name: apply-boss-jobs
-description: 通过桌面GUI，在已登录的Boss直聘网页中完成岗位筛选、打招呼、消息跟进与简历发送。适用于按求职偏好执行整轮投递的任务；禁止使用Playwright操作网站。
+description: 通过桌面GUI，在已登录的Boss直聘网页中完成岗位筛选、打招呼、消息跟进与简历发送。
 ---
 
 # Boss直聘自动化投递
